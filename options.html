@@ -1,0 +1,28 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>YouTube TV X-Ray settings</title>
+    <style>
+      body { max-width: 620px; margin: 40px auto; padding: 0 20px; color: #202124; font: 14px/1.5 Arial, sans-serif; }
+      h1 { font-size: 24px; }
+      label { display: block; margin: 22px 0 6px; font-weight: 700; }
+      input { box-sizing: border-box; width: 100%; padding: 10px; }
+      button { margin-top: 18px; padding: 9px 16px; }
+      #status { min-height: 1.5em; color: #137333; }
+      .hint { color: #5f6368; }
+    </style>
+  </head>
+  <body>
+    <h1>YouTube TV X-Ray settings</h1>
+    <p class="hint">API keys are stored in this browser profile and are not included in the extension package.</p>
+    <label for="tmdb">TMDb API key (optional; episode details and cast)</label>
+    <input id="tmdb" type="password" autocomplete="off">
+    <label for="gemini">Gemini API key (optional; scene-specific context)</label>
+    <input id="gemini" type="password" autocomplete="off">
+    <button id="save" type="button">Save settings</button>
+    <p id="status" role="status"></p>
+    <script src="options.js"></script>
+  </body>
+</html>

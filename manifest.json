@@ -1,0 +1,28 @@
+{
+  "manifest_version": 3,
+  "name": "YouTube TV X-Ray",
+  "version": "1.0.0",
+  "description": "A private, pause-to-open companion panel for YouTube TV.",
+  "permissions": ["storage"],
+  "host_permissions": [
+    "https://tv.youtube.com/*",
+    "https://www.youtube.com/tv*",
+    "https://api.themoviedb.org/*",
+    "https://generativelanguage.googleapis.com/*"
+  ],
+  "background": {
+    "service_worker": "background.js"
+  },
+  "options_page": "options.html",
+  "content_scripts": [
+    {
+      "matches": [
+        "https://tv.youtube.com/*",
+        "https://www.youtube.com/tv*"
+      ],
+      "js": ["content.js"],
+      "css": ["overlay.css"],
+      "run_at": "document_idle"
+    }
+  ]
+}
