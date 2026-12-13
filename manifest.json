@@ -2,7 +2,7 @@
   "manifest_version": 3,
   "name": "YouTube TV X-Ray",
   "version": "1.0.0",
-  "description": "A private, pause-to-open companion panel for YouTube TV.",
+  "description": "A pause-to-open companion panel for YouTube TV.",
   "permissions": ["storage"],
   "host_permissions": [
     "https://tv.youtube.com/*",
